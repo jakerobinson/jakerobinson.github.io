@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The technology changes. The curiosity doesn’t.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://geekafterfive.com/2015/04/30/virtual-appliances-in-the-devops-era/">
+  <link rel="alternate" type="application/rss+xml" title="Geek After Five" href="/feed.xml">
+  <script>
+    try {
+      const saved = localStorage.getItem('gaf-theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+  <title>Virtual Appliances in the DevOps Era · Geek After Five</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="brand" href="/">Geek After Five</a>
+      <nav aria-label="Site" class="site-nav">
+        <details class="post-menu">
+          <summary>Posts</summary>
+          <ul><li><a href="/2015/04/30/virtual-appliances-in-the-devops-era/">Virtual Appliances in the DevOps Era</a></li><li><a href="/2013/07/30/the-infrastructure-years/">The Infrastructure Years</a></li></ul>
+        </details>
+        <a href="/feed.xml">RSS</a>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode" hidden>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path class="moon" d="M20.8 15A9.2 9.2 0 0 1 9 3.2 9.2 9.2 0 1 0 20.8 15Z"/>
+            <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1"><article class="entry">
+    <header class="entry-header">
+      <time datetime="2015-04-30">April 30, 2015</time>
+      <h1 class="entry-title">Virtual Appliances in the DevOps Era</h1>
+    </header>
+    <div class="prose"><h2>My perspective on &#39;software defined&#39;</h2>
+<p>We often talk about things being &#39;software defined&#39; and many take that to mean simply that there is no hardware required for the system in question, or that something simply runs in a virtual appliance. As an Automation Architect, my perspective is: for something to be software defined, I expect it&#39;s configuration to be definable as code. I should be able to clearly define what my systems should look like, also known as &#39;desired state.&#39; </p>
+<h2>Virtual Reality</h2>
+<p>Virtual Machines opened doors to new levels of automation that eventually enabled the idea that marketing types like to call &#39;cloud.&#39; No longer was a running OS bound to a specific metal chassis. We are able to migrate a running virtual machine from one metal box to another over the network like magic. We increased datacenter efficiencies to ridiculous levels by sharing CPU time, deduplicating memory and storage.</p>
+<h2>Rise of the Appliance</h2>
+<p>Virtual appliances allowed ISVs to provide their software as a turn-key black box. Customers can simply download and run the appliance. No installation headaches, no complicated configuration to get started. Everything from the operating system up to the application is there.</p>
+<h2>Pretty Little Snowflakes</h2>
+<p>Virtualization continued to mature, and we learned that a single human can now manage hundreds to thousands of virtual machines. &#39;Snowflake&#39; servers are still commonplace in smaller IT organizations, but in order for someone to scale and manage a thousand VMs, we have to increase our ability to automate and remove complexity. IT orgs started standardizing on a &#39;house OS&#39; for their applications. For many this meant an agreed upon distribution of Linux. I realize there is a percentage of off-the-shelf software that might require Windows, and those will always be one-offs. Armed with a basic template to build upon, configuration management tools like Chef and Puppet allow us to define the business role of a VM, its packages and configuration, and apply execute configuration from this description. Now, VMs are less fragile because they are recomposable from code. Virtual machine backups mean very little if I can recompose my system from scratch. Now I can focus more attention on backing up my data instead of my OS and application configuration. Package upgrades and configuration changes can happen datacenter-wide to a thousand OSes with a change to a few lines of code.   </p>
+<blockquote class="twitter-tweet" data-partner="tweetdeck"><p lang="en" dir="ltr">virtual appliances are a crutch for software with bad packaging/deployment.</p>&mdash; jaker (@jakerobinson) <a href="https://twitter.com/jakerobinson/status/555438309833310208">January 14, 2015</a></blockquote>
+
+
+<h2>Stop Boxing Us In</h2>
+<p>Let&#39;s get to the point. Managing virtual appliances does not scale. They&#39;re still great for demos, deployment, and smaller IT orgs, but terrible for &#39;day 2 operations&#39; in larger organizations. They don&#39;t use our OS of choice, we can rarely put monitoring or configuration agents on them without voiding warranties, and on and on I can go. The problem however, is not virtual appliances, but the fact that it is the <em>only option</em> given to us by some software vendors. Some do this because their software may be very complex to install, or it&#39;s just plain easier to support. Maybe some even fear intellectual property being exposed if their software was not in a black box. Whatever the reason, ISVs should be working to fix <em>those</em> things, not using virtual appliances as a crutch. You might even discover that building virtual appliances is a lot easier if you simplify your application packaging and configuration. Keep making virtual appliances, but give me packages to install so I can continue to scale and manage thousands of VMs.</p>
+</div>
+    <nav class="next-post" aria-label="Next article"><span>Keep reading</span><a href="/2013/07/30/the-infrastructure-years/">The Infrastructure Years <span aria-hidden="true">↗</span></a></nav>
+  </article></main>
+  <footer class="shell site-footer"><a href="/">Geek After Five</a><div><a href="/about/">About</a><a href="/feed.xml">RSS</a></div></footer>
+</body>
+</html>

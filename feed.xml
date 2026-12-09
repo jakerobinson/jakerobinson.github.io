@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+  <title>Geek After Five</title>
+  <link>https://geekafterfive.com/</link>
+  <atom:link href="https://geekafterfive.com/feed.xml" rel="self" type="application/rss+xml" />
+  <description>The technology changes. The curiosity doesn’t.</description>
+  <item>
+    <title>Virtual Appliances in the DevOps Era</title>
+    <link>https://geekafterfive.com/2015/04/30/virtual-appliances-in-the-devops-era/</link>
+    <guid>https://geekafterfive.com/2015/04/30/virtual-appliances-in-the-devops-era/</guid>
+    <pubDate>Thu, 30 Apr 2015 17:05:50 GMT</pubDate>
+    <description>&lt;h2&gt;My perspective on &amp;#39;software defined&amp;#39;&lt;/h2&gt;
+&lt;p&gt;We often talk about things being &amp;#39;software defined&amp;#39; and many take that to mean simply that there is no hardware required for the system in question, or that something simply runs in a virtual appliance. As an Automation Architect, my perspective is: for something to be software defined, I expect it&amp;#39;s configuration to be definable as code. I should be able to clearly define what my systems should look like, also known as &amp;#39;desired state.&amp;#39; &lt;/p&gt;
+&lt;h2&gt;Virtual Reality&lt;/h2&gt;
+&lt;p&gt;Virtual Machines opened doors to new levels of automation that eventually enabled the idea that marketing types like to call &amp;#39;cloud.&amp;#39; No longer was a running OS bound to a specific metal chassis. We are able to migrate a running virtual machine from one metal box to another over the network like magic. We increased datacenter efficiencies to ridiculous levels by sharing CPU time, deduplicating memory and storage.&lt;/p&gt;
+&lt;h2&gt;Rise of the Appliance&lt;/h2&gt;
+&lt;p&gt;Virtual appliances allowed ISVs to provide their software as a turn-key black box. Customers can simply download and run the appliance. No installation headaches, no complicated configuration to get started. Everything from the operating system up to the application is there.&lt;/p&gt;
+&lt;h2&gt;Pretty Little Snowflakes&lt;/h2&gt;
+&lt;p&gt;Virtualization continued to mature, and we learned that a single human can now manage hundreds to thousands of virtual machines. &amp;#39;Snowflake&amp;#39; servers are still commonplace in smaller IT organizations, but in order for someone to scale and manage a thousand VMs, we have to increase our ability to automate and remove complexity. IT orgs started standardizing on a &amp;#39;house OS&amp;#39; for their applications. For many this meant an agreed upon distribution of Linux. I realize there is a percentage of off-the-shelf software that might require Windows, and those will always be one-offs. Armed with a basic template to build upon, configuration management tools like Chef and Puppet allow us to define the business role of a VM, its packages and configuration, and apply execute configuration from this description. Now, VMs are less fragile because they are recomposable from code. Virtual machine backups mean very little if I can recompose my system from scratch. Now I can focus more attention on backing up my data instead of my OS and application configuration. Package upgrades and configuration changes can happen datacenter-wide to a thousand OSes with a change to a few lines of code.   &lt;/p&gt;
+&lt;blockquote class=&quot;twitter-tweet&quot; data-partner=&quot;tweetdeck&quot;&gt;&lt;p lang=&quot;en&quot; dir=&quot;ltr&quot;&gt;virtual appliances are a crutch for software with bad packaging/deployment.&lt;/p&gt;&amp;mdash; jaker (@jakerobinson) &lt;a href=&quot;https://twitter.com/jakerobinson/status/555438309833310208&quot;&gt;January 14, 2015&lt;/a&gt;&lt;/blockquote&gt;
+
+
+&lt;h2&gt;Stop Boxing Us In&lt;/h2&gt;
+&lt;p&gt;Let&amp;#39;s get to the point. Managing virtual appliances does not scale. They&amp;#39;re still great for demos, deployment, and smaller IT orgs, but terrible for &amp;#39;day 2 operations&amp;#39; in larger organizations. They don&amp;#39;t use our OS of choice, we can rarely put monitoring or configuration agents on them without voiding warranties, and on and on I can go. The problem however, is not virtual appliances, but the fact that it is the &lt;em&gt;only option&lt;/em&gt; given to us by some software vendors. Some do this because their software may be very complex to install, or it&amp;#39;s just plain easier to support. Maybe some even fear intellectual property being exposed if their software was not in a black box. Whatever the reason, ISVs should be working to fix &lt;em&gt;those&lt;/em&gt; things, not using virtual appliances as a crutch. You might even discover that building virtual appliances is a lot easier if you simplify your application packaging and configuration. Keep making virtual appliances, but give me packages to install so I can continue to scale and manage thousands of VMs.&lt;/p&gt;
+</description>
+  </item>
+<item>
+    <title>The Infrastructure Years</title>
+    <link>https://geekafterfive.com/2013/07/30/the-infrastructure-years/</link>
+    <guid>https://geekafterfive.com/2013/07/30/the-infrastructure-years/</guid>
+    <pubDate>Tue, 30 Jul 2013 17:05:50 GMT</pubDate>
+    <description>&lt;p&gt;For the last 5 years, I have had a front row seat to a major transformation of Information Technology. In 2008 I was hired as employee #9 into a visionary company called Bluelock. Bluelock was a new kind of service company, completely dedicated to Infrastructure as a Service, First coined on Wikipedia my friend and CTO, Pat O’Day. Bluelock’s datacenters did not focus on traditional colocation. Bluelock focused on providing pools of resources dedicated to a particular client in a highly available multi-tenant infrastructure made up of multiple VMware VI 3.5 clusters. These pools are now known as Virtual Datacenters, and now come in all different shapes and sizes. As a Systems Engineer and later Solutions Architect, my passion gravitated toward the needs for automation of the infrastructure, not so much about adding infrastructure faster, but removing the human error from the equation. Automation doesn’t stop at the provider layer either. You may notice most of the content on my blog is about consuming cloud, not providing it.&lt;/p&gt;
+&lt;p&gt;Bluelock has been an amazing journey for me, and I will miss the Bluelock family that I’ve been with all the way back to just our start-up days.&lt;/p&gt;
+&lt;p&gt;A few highlights from my Bluelock days include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;vCloud 1.0 Powershell module&lt;/li&gt;
+&lt;li&gt;vExpert award for 2010-2013&lt;/li&gt;
+&lt;li&gt;vCloud Organizations Course at TrainSignal&lt;/li&gt;
+&lt;li&gt;VMworld session: Bare metal to the Cloud, and Beyond with Alan Renouf and Eric Williams&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+  </item>
+</channel></rss>

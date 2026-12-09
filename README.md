@@ -1,31 +1,19 @@
-# Jakerobinson.github.io
+# Geek After Five
 
-TODO: Write a gem description
+This is the source for [geekafterfive.com](https://geekafterfive.com). GitHub Pages serves the generated files at the root of `master`. The custom domain is set in `CNAME`.
 
-## Installation
+## Edit and preview
 
-Add this line to your application's Gemfile:
+The essay Markdown and bio are in `_blog`. Shared styles and client-side code are in `assets`. Use Node.js 20 or newer.
 
-```ruby
-gem 'jakerobinson.github.io'
+```sh
+npm --prefix _blog install
+npm --prefix _blog run build
+python3 -m http.server 3000 --directory _blog/dist
 ```
 
-And then execute:
+Open `http://localhost:3000` to preview. New posts use the same filename and front matter format as the existing files. The `date` field determines the permalink date and posting order.
 
-    $ bundle
+## Publish
 
-Or install it yourself as:
-
-    $ gem install jakerobinson.github.io
-
-## Usage
-
-TODO: Write usage instructions here
-
-## Contributing
-
-1. Fork it ( https://github.com/[my-github-username]/jakerobinson.github.io/fork )
-2. Create your feature branch (`git checkout -b my-new-feature`)
-3. Commit your changes (`git commit -am 'Add some feature'`)
-4. Push to the branch (`git push origin my-new-feature`)
-5. Create a new Pull Request
+Run `npm --prefix _blog run build -- --publish`, review the generated changes, and commit them along with the source edits. When retiring a post, remove its source file and generated page in the same commit.

@@ -1,0 +1,6 @@
+{
+  "name": "geek-after-five",
+  "private": true,
+  "scripts": { "build": "node build.cjs", "preview": "python3 preview.py" },
+  "dependencies": { "marked": "^16.4.2" }
+}

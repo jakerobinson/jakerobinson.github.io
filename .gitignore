@@ -1,3 +1,6 @@
-_site
 .DS_Store
+_site/
+.jekyll-cache/
 Gemfile.lock
+_blog/dist/
+_blog/node_modules/

@@ -1,3 +1,5 @@
 name: Geek After Five
-highlighter: rouge
-permalink: pretty
+url: https://geekafterfive.com
+exclude:
+  - _blog
+  - README.md
